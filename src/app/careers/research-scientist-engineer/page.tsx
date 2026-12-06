@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 
 const keyFacts: KeyFact[] = [
   { label: "Role type", lines: ["Full-time role, Bay Area preferred (remote considered)"] },
-  { label: "Start date", lines: ["ASAP (ideally by Jan 2027)"] },
+  { label: "Start date", lines: ["January 2027"] },
   {
     label: "Salary",
     lines: [
@@ -35,8 +35,8 @@ const keyFacts: KeyFact[] = [
   },
   {
     label: "Application deadline",
-    lines: ["Tuesday, December 1, 2026, EOD\u00a0AOE"],
-    note: "We review applications on a rolling basis and may make offers early, so we encourage you to apply as soon as possible.",
+    lines: ["Rolling"],
+    note: "We review applications on a rolling basis, so we encourage you to apply as soon as possible.",
   },
 ];
 
